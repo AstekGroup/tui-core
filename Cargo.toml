@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["Your Name <your.email@example.com>"]
 description = "A modular TUI template built with Ratatui"
 license = "MIT"
-repository = "https://github.com/yourusername/tui-core"
+repository = "https://github.com/AstekGroup/tui-core"
 keywords = ["tui", "terminal", "ratatui", "cli"]
 categories = ["command-line-interface"]
 
