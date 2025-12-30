@@ -1,0 +1,34 @@
+[package]
+name = "fractal-generator"
+version = "0.1.0"
+edition = "2021"
+description = "A TUI fractal generator built with tui-core"
+
+[dependencies]
+# Use tui-core as local dependency
+tui-core = { path = "../.." }
+
+# TUI Framework
+ratatui = "0.29"
+
+# Terminal backend
+crossterm = { version = "0.28", features = ["event-stream"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Error handling
+color-eyre = "0.6"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# CLI arguments
+clap = { version = "4", features = ["derive"] }
+
+# Parallel computation
+rayon = "1.10"
+
+# Math utilities
+num-complex = "0.4"

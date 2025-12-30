@@ -1,0 +1,36 @@
+[package]
+name = "file-explorer"
+version = "0.1.0"
+edition = "2021"
+description = "A TUI file explorer built with tui-core"
+
+[dependencies]
+# Use tui-core as local dependency
+tui-core = { path = "../.." }
+
+# TUI Framework
+ratatui = "0.29"
+
+# Terminal backend
+crossterm = { version = "0.28", features = ["event-stream"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Error handling
+color-eyre = "0.6"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# CLI arguments
+clap = { version = "4", features = ["derive"] }
+
+# File system utilities
+walkdir = "2"
+humansize = "2"
+chrono = "0.4"
+
+# File type detection
+infer = "0.16"
